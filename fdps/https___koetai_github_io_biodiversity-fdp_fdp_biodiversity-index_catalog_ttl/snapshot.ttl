@@ -9,16 +9,16 @@
 
 <https://raw.githubusercontent.com/Koetai/biodiversity-fdp/main/fdp/biodiversity-index/> a <http://www.re3data.org/schema/3-0#Repository>,
         fdp-o:MetadataService ;
-    dcterms:description "Static FAIR Data Point index over biodiversity infrastructures. Each sub-catalog describes one resource and lists every way to obtain it: native portal and APIs, bulk files, cloud buckets and copies in aggregators (GBIF, QLever, Koetai). Provenance is preserved, not deduplicated: the iNaturalist subset in GBIF appears under both."@en ;
+    dcterms:description "Lean FAIR Data Point index over biodiversity infrastructures. Each sub-catalog describes one resource and lists every way to obtain it: native portal and APIs, bulk files, cloud buckets and copies in aggregators (GBIF, QLever, Koetai). Provenance is preserved, not deduplicated: the iNaturalist subset in GBIF appears under both."@en ;
     dcterms:hasPart <https://raw.githubusercontent.com/Koetai/biodiversity-fdp/main/fdp/biodiversity-index/contributors.ttl> ;
     dcterms:identifier "https://koetai.github.io/biodiversity-fdp/",
         "https://raw.githubusercontent.com/Koetai/biodiversity-fdp/main/fdp/biodiversity-index/" ;
     dcterms:license <https://creativecommons.org/publicdomain/zero/1.0/> ;
-    dcterms:modified "2026-11-09"^^xsd:date ;
+    dcterms:modified "2026-11-29"^^xsd:date ;
     dcterms:publisher <https://raw.githubusercontent.com/Koetai/biodiversity-fdp/main/fdp/biodiversity-index/publisher-curator> ;
     dcterms:references <https://koetai.semscape.org/fdp>,
         <https://koetai.semscape.org/mangal> ;
-    dcterms:title "Biodiversity FDP — overarching index"@en ;
+    dcterms:title "Data Platter — overarching index"@en ;
     ns1:persistencePolicy <https://github.com/Koetai/biodiversity-fdp/blob/main/PERSISTENCE.md> ;
     dcat:landingPage <https://koetai.github.io/biodiversity-fdp/> ;
     ldp:contains <https://raw.githubusercontent.com/Koetai/biodiversity-fdp/main/fdp/bhl-fdp/catalog.ttl>,
@@ -42,9 +42,9 @@
         fdp-o:MetadataService ;
     dcterms:identifier "https://koetai.github.io/biodiversity-fdp/fdp/bhl-fdp/catalog.ttl",
         "https://raw.githubusercontent.com/Koetai/biodiversity-fdp/main/fdp/bhl-fdp/" ;
-    dcterms:modified "2026-10-06"^^xsd:date ;
+    dcterms:modified "2026-11-29"^^xsd:date ;
     dcterms:publisher <https://raw.githubusercontent.com/Koetai/biodiversity-fdp/main/fdp/bhl-fdp/publisher-curator> ;
-    dcterms:title "Biodiversity Heritage Library FAIR Data Point — Biodiversity FDP"@en ;
+    dcterms:title "Biodiversity Heritage Library FAIR Data Point — Data Platter"@en ;
     fdp-o:hasCatalog <https://raw.githubusercontent.com/Koetai/biodiversity-fdp/main/fdp/bhl-fdp/catalog.ttl#catalog> .
 
 <https://raw.githubusercontent.com/Koetai/biodiversity-fdp/main/fdp/bhl-fdp/bhl-koetai-sample> a dcat:Dataset ;
@@ -180,9 +180,9 @@
         fdp-o:MetadataService ;
     dcterms:identifier "https://koetai.github.io/biodiversity-fdp/fdp/flair-gg-fdp/catalog.ttl",
         "https://raw.githubusercontent.com/Koetai/biodiversity-fdp/main/fdp/flair-gg-fdp/" ;
-    dcterms:modified "2026-10-07"^^xsd:date ;
+    dcterms:modified "2026-11-29"^^xsd:date ;
     dcterms:publisher <https://raw.githubusercontent.com/Koetai/biodiversity-fdp/main/fdp/flair-gg-fdp/publisher-curator> ;
-    dcterms:title "FLAIR-GG FAIR Data Point — Biodiversity FDP"@en ;
+    dcterms:title "FLAIR-GG FAIR Data Point — Data Platter"@en ;
     fdp-o:hasCatalog <https://raw.githubusercontent.com/Koetai/biodiversity-fdp/main/fdp/flair-gg-fdp/catalog.ttl#catalog> .
 
 <https://raw.githubusercontent.com/Koetai/biodiversity-fdp/main/fdp/flair-gg-fdp/bgusal-2025-02> a dcat:Dataset ;
@@ -772,9 +772,9 @@
         fdp-o:MetadataService ;
     dcterms:identifier "https://koetai.github.io/biodiversity-fdp/fdp/gbif-fdp/catalog.ttl",
         "https://raw.githubusercontent.com/Koetai/biodiversity-fdp/main/fdp/gbif-fdp/" ;
-    dcterms:modified "2026-10-06"^^xsd:date ;
+    dcterms:modified "2026-11-29"^^xsd:date ;
     dcterms:publisher <https://raw.githubusercontent.com/Koetai/biodiversity-fdp/main/fdp/gbif-fdp/publisher-curator> ;
-    dcterms:title "GBIF FAIR Data Point — Biodiversity FDP"@en ;
+    dcterms:title "GBIF FAIR Data Point — Data Platter"@en ;
     fdp-o:hasCatalog <https://raw.githubusercontent.com/Koetai/biodiversity-fdp/main/fdp/gbif-fdp/catalog.ttl#catalog> .
 
 <https://raw.githubusercontent.com/Koetai/biodiversity-fdp/main/fdp/gbif-fdp/catalog.ttl> foaf:primaryTopic <https://raw.githubusercontent.com/Koetai/biodiversity-fdp/main/fdp/gbif-fdp/> .
@@ -914,9 +914,9 @@
         fdp-o:MetadataService ;
     dcterms:identifier "https://koetai.github.io/biodiversity-fdp/fdp/geonames-fdp/catalog.ttl",
         "https://raw.githubusercontent.com/Koetai/biodiversity-fdp/main/fdp/geonames-fdp/" ;
-    dcterms:modified "2026-10-06"^^xsd:date ;
+    dcterms:modified "2026-11-29"^^xsd:date ;
     dcterms:publisher <https://raw.githubusercontent.com/Koetai/biodiversity-fdp/main/fdp/geonames-fdp/publisher-curator> ;
-    dcterms:title "GeoNames FAIR Data Point — Biodiversity FDP"@en ;
+    dcterms:title "GeoNames FAIR Data Point — Data Platter"@en ;
     fdp-o:hasCatalog <https://raw.githubusercontent.com/Koetai/biodiversity-fdp/main/fdp/geonames-fdp/catalog.ttl#catalog> .
 
 <https://raw.githubusercontent.com/Koetai/biodiversity-fdp/main/fdp/geonames-fdp/catalog.ttl> foaf:primaryTopic <https://raw.githubusercontent.com/Koetai/biodiversity-fdp/main/fdp/geonames-fdp/> .
@@ -993,9 +993,9 @@
         fdp-o:MetadataService ;
     dcterms:identifier "https://koetai.github.io/biodiversity-fdp/fdp/inaturalist-fdp/catalog.ttl",
         "https://raw.githubusercontent.com/Koetai/biodiversity-fdp/main/fdp/inaturalist-fdp/" ;
-    dcterms:modified "2026-10-06"^^xsd:date ;
+    dcterms:modified "2026-11-29"^^xsd:date ;
     dcterms:publisher <https://raw.githubusercontent.com/Koetai/biodiversity-fdp/main/fdp/inaturalist-fdp/publisher-curator> ;
-    dcterms:title "iNaturalist FAIR Data Point — Biodiversity FDP"@en ;
+    dcterms:title "iNaturalist FAIR Data Point — Data Platter"@en ;
     fdp-o:hasCatalog <https://raw.githubusercontent.com/Koetai/biodiversity-fdp/main/fdp/inaturalist-fdp/catalog.ttl#catalog> .
 
 <https://raw.githubusercontent.com/Koetai/biodiversity-fdp/main/fdp/inaturalist-fdp/catalog.ttl> foaf:primaryTopic <https://raw.githubusercontent.com/Koetai/biodiversity-fdp/main/fdp/inaturalist-fdp/> .
@@ -1137,9 +1137,9 @@
         fdp-o:MetadataService ;
     dcterms:identifier "https://koetai.github.io/biodiversity-fdp/fdp/openstreetmap-fdp/catalog.ttl",
         "https://raw.githubusercontent.com/Koetai/biodiversity-fdp/main/fdp/openstreetmap-fdp/" ;
-    dcterms:modified "2026-10-06"^^xsd:date ;
+    dcterms:modified "2026-11-29"^^xsd:date ;
     dcterms:publisher <https://raw.githubusercontent.com/Koetai/biodiversity-fdp/main/fdp/openstreetmap-fdp/publisher-curator> ;
-    dcterms:title "OpenStreetMap FAIR Data Point — Biodiversity FDP"@en ;
+    dcterms:title "OpenStreetMap FAIR Data Point — Data Platter"@en ;
     fdp-o:hasCatalog <https://raw.githubusercontent.com/Koetai/biodiversity-fdp/main/fdp/openstreetmap-fdp/catalog.ttl#catalog> .
 
 <https://raw.githubusercontent.com/Koetai/biodiversity-fdp/main/fdp/openstreetmap-fdp/catalog.ttl> foaf:primaryTopic <https://raw.githubusercontent.com/Koetai/biodiversity-fdp/main/fdp/openstreetmap-fdp/> .
@@ -1300,9 +1300,9 @@
         fdp-o:MetadataService ;
     dcterms:identifier "https://koetai.github.io/biodiversity-fdp/fdp/plazi-fdp/catalog.ttl",
         "https://raw.githubusercontent.com/Koetai/biodiversity-fdp/main/fdp/plazi-fdp/" ;
-    dcterms:modified "2026-10-06"^^xsd:date ;
+    dcterms:modified "2026-11-29"^^xsd:date ;
     dcterms:publisher <https://raw.githubusercontent.com/Koetai/biodiversity-fdp/main/fdp/plazi-fdp/publisher-curator> ;
-    dcterms:title "Plazi FAIR Data Point — Biodiversity FDP"@en ;
+    dcterms:title "Plazi FAIR Data Point — Data Platter"@en ;
     fdp-o:hasCatalog <https://raw.githubusercontent.com/Koetai/biodiversity-fdp/main/fdp/plazi-fdp/catalog.ttl#catalog> .
 
 <https://raw.githubusercontent.com/Koetai/biodiversity-fdp/main/fdp/plazi-fdp/catalog.ttl> foaf:primaryTopic <https://raw.githubusercontent.com/Koetai/biodiversity-fdp/main/fdp/plazi-fdp/> .
@@ -1446,9 +1446,9 @@
         fdp-o:MetadataService ;
     dcterms:identifier "https://koetai.github.io/biodiversity-fdp/fdp/uniprot-fdp/catalog.ttl",
         "https://raw.githubusercontent.com/Koetai/biodiversity-fdp/main/fdp/uniprot-fdp/" ;
-    dcterms:modified "2026-10-06"^^xsd:date ;
+    dcterms:modified "2026-11-29"^^xsd:date ;
     dcterms:publisher <https://raw.githubusercontent.com/Koetai/biodiversity-fdp/main/fdp/uniprot-fdp/publisher-curator> ;
-    dcterms:title "UniProt FAIR Data Point — Biodiversity FDP"@en ;
+    dcterms:title "UniProt FAIR Data Point — Data Platter"@en ;
     fdp-o:hasCatalog <https://raw.githubusercontent.com/Koetai/biodiversity-fdp/main/fdp/uniprot-fdp/catalog.ttl#catalog> .
 
 <https://raw.githubusercontent.com/Koetai/biodiversity-fdp/main/fdp/uniprot-fdp/catalog.ttl> foaf:primaryTopic <https://raw.githubusercontent.com/Koetai/biodiversity-fdp/main/fdp/uniprot-fdp/> .
