@@ -1,5 +1,34 @@
 [
   {
+    "@id": "http://fairdatapointorphanet.info:7070",
+    "@type": [
+      "https://w3id.org/fdp/fdp-o#FAIRDataPoint",
+      "http://www.w3.org/ns/dcat#DataService"
+    ],
+    "http://purl.org/dc/terms/modified": [
+      {
+        "@type": "http://www.w3.org/2001/XMLSchema#dateTime",
+        "@value": "2026-12-22T09:43:07.633762+00:00"
+      }
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@language": "en",
+        "@value": ""
+      }
+    ],
+    "http://www.w3.org/ns/dcat#endpointURL": [
+      {
+        "@id": "http://fairdatapointorphanet.info:7070"
+      }
+    ],
+    "https://schema.org/numberOfItems": [
+      {
+        "@value": 2
+      }
+    ]
+  },
+  {
     "@id": "https://fdp.duchennedatafoundation.org",
     "@type": [
       "https://w3id.org/fdp/fdp-o#FAIRDataPoint",
@@ -8,7 +37,7 @@
     "http://purl.org/dc/terms/modified": [
       {
         "@type": "http://www.w3.org/2001/XMLSchema#dateTime",
-        "@value": "2026-12-21T09:55:27.608801+00:00"
+        "@value": "2026-12-22T09:43:07.633762+00:00"
       }
     ],
     "http://purl.org/dc/terms/title": [
@@ -43,7 +72,7 @@
     "http://purl.org/dc/terms/modified": [
       {
         "@type": "http://www.w3.org/2001/XMLSchema#dateTime",
-        "@value": "2026-12-21T09:55:27.608801+00:00"
+        "@value": "2026-12-22T09:43:07.633762+00:00"
       }
     ],
     "http://purl.org/dc/terms/title": [
@@ -64,35 +93,6 @@
     ]
   },
   {
-    "@id": "http://fairdatapointorphanet.info:7070",
-    "@type": [
-      "https://w3id.org/fdp/fdp-o#FAIRDataPoint",
-      "http://www.w3.org/ns/dcat#DataService"
-    ],
-    "http://purl.org/dc/terms/modified": [
-      {
-        "@type": "http://www.w3.org/2001/XMLSchema#dateTime",
-        "@value": "2026-12-21T09:55:27.608801+00:00"
-      }
-    ],
-    "http://purl.org/dc/terms/title": [
-      {
-        "@language": "en",
-        "@value": ""
-      }
-    ],
-    "http://www.w3.org/ns/dcat#endpointURL": [
-      {
-        "@id": "http://fairdatapointorphanet.info:7070"
-      }
-    ],
-    "https://schema.org/numberOfItems": [
-      {
-        "@value": 2
-      }
-    ]
-  },
-  {
     "@id": "https://koetai.github.io/biodiversity-fdp/fdp/biodiversity-index/catalog.ttl",
     "@type": [
       "https://w3id.org/fdp/fdp-o#FAIRDataPoint",
@@ -101,7 +101,7 @@
     "http://purl.org/dc/terms/modified": [
       {
         "@type": "http://www.w3.org/2001/XMLSchema#dateTime",
-        "@value": "2026-12-21T09:55:27.608801+00:00"
+        "@value": "2026-12-22T09:43:07.633762+00:00"
       }
     ],
     "http://purl.org/dc/terms/title": [
@@ -118,41 +118,6 @@
     "https://schema.org/numberOfItems": [
       {
         "@value": 8
-      }
-    ]
-  },
-  {
-    "@id": "https://fdp.wikipathways.org/index.ttl",
-    "@type": [
-      "https://w3id.org/fdp/fdp-o#FAIRDataPoint",
-      "http://www.w3.org/ns/dcat#DataService"
-    ],
-    "http://purl.org/dc/terms/description": [
-      {
-        "@language": "en",
-        "@value": "This FAIR Data Point deployment is used to describe WikiPathways."
-      }
-    ],
-    "http://purl.org/dc/terms/modified": [
-      {
-        "@type": "http://www.w3.org/2001/XMLSchema#dateTime",
-        "@value": "2026-12-21T09:55:27.608801+00:00"
-      }
-    ],
-    "http://purl.org/dc/terms/title": [
-      {
-        "@language": "en",
-        "@value": "WikiPathways FAIR Data Point"
-      }
-    ],
-    "http://www.w3.org/ns/dcat#endpointURL": [
-      {
-        "@id": "https://fdp.wikipathways.org/index.ttl"
-      }
-    ],
-    "https://schema.org/numberOfItems": [
-      {
-        "@value": 2
       }
     ]
   },
@@ -175,7 +140,7 @@
     "http://purl.org/dc/terms/modified": [
       {
         "@type": "http://www.w3.org/2001/XMLSchema#dateTime",
-        "@value": "2026-12-21T09:55:27.608801+00:00"
+        "@value": "2026-12-22T09:43:07.633762+00:00"
       }
     ],
     "http://purl.org/dc/terms/publisher": [
@@ -204,6 +169,41 @@
       },
       {
         "@id": "https://koetai.github.io/biodiversity-fdp/fdp/biodiversity-index/catalog.ttl"
+      }
+    ]
+  },
+  {
+    "@id": "https://fdp.wikipathways.org/index.ttl",
+    "@type": [
+      "https://w3id.org/fdp/fdp-o#FAIRDataPoint",
+      "http://www.w3.org/ns/dcat#DataService"
+    ],
+    "http://purl.org/dc/terms/description": [
+      {
+        "@language": "en",
+        "@value": "This FAIR Data Point deployment is used to describe WikiPathways."
+      }
+    ],
+    "http://purl.org/dc/terms/modified": [
+      {
+        "@type": "http://www.w3.org/2001/XMLSchema#dateTime",
+        "@value": "2026-12-22T09:43:07.633762+00:00"
+      }
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@language": "en",
+        "@value": "WikiPathways FAIR Data Point"
+      }
+    ],
+    "http://www.w3.org/ns/dcat#endpointURL": [
+      {
+        "@id": "https://fdp.wikipathways.org/index.ttl"
+      }
+    ],
+    "https://schema.org/numberOfItems": [
+      {
+        "@value": 2
       }
     ]
   }
