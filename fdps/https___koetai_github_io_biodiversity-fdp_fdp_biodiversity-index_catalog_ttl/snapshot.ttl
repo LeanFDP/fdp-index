@@ -14,7 +14,7 @@
     dcterms:identifier "https://koetai.github.io/biodiversity-fdp/",
         "https://raw.githubusercontent.com/Koetai/biodiversity-fdp/main/fdp/biodiversity-index/" ;
     dcterms:license <https://creativecommons.org/publicdomain/zero/1.0/> ;
-    dcterms:modified "2026-11-29"^^xsd:date ;
+    dcterms:modified "2026-12-11"^^xsd:date ;
     dcterms:publisher <https://raw.githubusercontent.com/Koetai/biodiversity-fdp/main/fdp/biodiversity-index/publisher-curator> ;
     dcterms:references <https://koetai.semscape.org/fdp>,
         <https://koetai.semscape.org/mangal> ;
@@ -22,6 +22,7 @@
     ns1:persistencePolicy <https://github.com/Koetai/biodiversity-fdp/blob/main/PERSISTENCE.md> ;
     dcat:landingPage <https://koetai.github.io/biodiversity-fdp/> ;
     ldp:contains <https://raw.githubusercontent.com/Koetai/biodiversity-fdp/main/fdp/bhl-fdp/catalog.ttl>,
+        <https://raw.githubusercontent.com/Koetai/biodiversity-fdp/main/fdp/enpkg-fdp/catalog.ttl>,
         <https://raw.githubusercontent.com/Koetai/biodiversity-fdp/main/fdp/flair-gg-fdp/catalog.ttl>,
         <https://raw.githubusercontent.com/Koetai/biodiversity-fdp/main/fdp/gbif-fdp/catalog.ttl>,
         <https://raw.githubusercontent.com/Koetai/biodiversity-fdp/main/fdp/geonames-fdp/catalog.ttl>,
@@ -30,6 +31,7 @@
         <https://raw.githubusercontent.com/Koetai/biodiversity-fdp/main/fdp/plazi-fdp/catalog.ttl>,
         <https://raw.githubusercontent.com/Koetai/biodiversity-fdp/main/fdp/uniprot-fdp/catalog.ttl> ;
     fdp-o:hasCatalog <https://raw.githubusercontent.com/Koetai/biodiversity-fdp/main/fdp/bhl-fdp/catalog.ttl#catalog>,
+        <https://raw.githubusercontent.com/Koetai/biodiversity-fdp/main/fdp/enpkg-fdp/catalog.ttl#catalog>,
         <https://raw.githubusercontent.com/Koetai/biodiversity-fdp/main/fdp/flair-gg-fdp/catalog.ttl#catalog>,
         <https://raw.githubusercontent.com/Koetai/biodiversity-fdp/main/fdp/gbif-fdp/catalog.ttl#catalog>,
         <https://raw.githubusercontent.com/Koetai/biodiversity-fdp/main/fdp/geonames-fdp/catalog.ttl#catalog>,
@@ -37,6 +39,10 @@
         <https://raw.githubusercontent.com/Koetai/biodiversity-fdp/main/fdp/openstreetmap-fdp/catalog.ttl#catalog>,
         <https://raw.githubusercontent.com/Koetai/biodiversity-fdp/main/fdp/plazi-fdp/catalog.ttl#catalog>,
         <https://raw.githubusercontent.com/Koetai/biodiversity-fdp/main/fdp/uniprot-fdp/catalog.ttl#catalog> .
+
+<https://raw.githubusercontent.com/Koetai/biodiversity-fdp/main/fdp/enpkg-fdp/publisher-curator> a foaf:Person ;
+    foaf:homepage <https://orcid.org/0000-0001-9773-4008> ;
+    foaf:name "Andra Waagmeester" .
 
 <https://raw.githubusercontent.com/Koetai/biodiversity-fdp/main/fdp/bhl-fdp/> a <http://www.re3data.org/schema/3-0#Repository>,
         fdp-o:MetadataService ;
@@ -175,6 +181,86 @@
 <https://raw.githubusercontent.com/Koetai/biodiversity-fdp/main/fdp/biodiversity-index/publisher-curator> a foaf:Person ;
     foaf:homepage <https://orcid.org/0000-0001-9773-4008> ;
     foaf:name "Andra Waagmeester" .
+
+<https://raw.githubusercontent.com/Koetai/biodiversity-fdp/main/fdp/enpkg-fdp/> a <http://www.re3data.org/schema/3-0#Repository>,
+        fdp-o:MetadataService ;
+    dcterms:identifier "https://koetai.github.io/biodiversity-fdp/fdp/enpkg-fdp/catalog.ttl",
+        "https://raw.githubusercontent.com/Koetai/biodiversity-fdp/main/fdp/enpkg-fdp/" ;
+    dcterms:modified "2026-12-11"^^xsd:date ;
+    dcterms:publisher <https://raw.githubusercontent.com/Koetai/biodiversity-fdp/main/fdp/enpkg-fdp/publisher-source> ;
+    dcterms:title "ENPKG - Experimental Natural Products Knowledge Graph FAIR Data Point — Data Platter"@en ;
+    fdp-o:hasCatalog <https://raw.githubusercontent.com/Koetai/biodiversity-fdp/main/fdp/enpkg-fdp/catalog.ttl#catalog> .
+
+<https://raw.githubusercontent.com/Koetai/biodiversity-fdp/main/fdp/enpkg-fdp/catalog.ttl> foaf:primaryTopic <https://raw.githubusercontent.com/Koetai/biodiversity-fdp/main/fdp/enpkg-fdp/> .
+
+<https://raw.githubusercontent.com/Koetai/biodiversity-fdp/main/fdp/enpkg-fdp/dist-enpkg-1-600-plant-extracts-on> a dcat:Distribution ;
+    dcterms:description "How to get it: 17 Turtle files, about 0.26 GB. Download them from the record or run `zenodo_get 10.5281/zenodo.7824642`, then load them into any triple store. The concept DOI 10.5281/zenodo.7215465 always resolves to the latest version. CC BY 4.0."@en ;
+    dcterms:title "ENPKG 1,600 plant extracts on Zenodo (v0.1.0, 2023-04-13)"@en ;
+    dcterms:type <https://raw.githubusercontent.com/Koetai/biodiversity-fdp/main/fdp/vocab/access-methods.ttl#rdf-dump> ;
+    dcat:accessURL <https://doi.org/10.5281/zenodo.7824642> ;
+    dcat:downloadURL <https://doi.org/10.5281/zenodo.7824642> ;
+    dcat:mediaType <https://www.iana.org/assignments/media-types/text/turtle> .
+
+<https://raw.githubusercontent.com/Koetai/biodiversity-fdp/main/fdp/enpkg-fdp/dist-enpkg-full-workflow-on-github> a dcat:Distribution ;
+    dcterms:description "How to get it: Code that processes each sample's LC-MS data (ISDB, SIRIUS/CANOPUS, molecular networks) and builds the RDF graph. Run it to rebuild or extend the graph from your own samples (GPL-3.0)."@en ;
+    dcterms:title "enpkg_full workflow on GitHub"@en ;
+    dcterms:type <https://raw.githubusercontent.com/Koetai/biodiversity-fdp/main/fdp/vocab/access-methods.ttl#source-repository> ;
+    dcat:accessURL <https://github.com/enpkg/enpkg_full> .
+
+<https://raw.githubusercontent.com/Koetai/biodiversity-fdp/main/fdp/enpkg-fdp/dist-enpkg-home-page> a dcat:Distribution ;
+    dcterms:description "How to get it: Open the page for links to the GraphDB workbench, the vocabulary and the code. The page carries Bioschemas DataCatalog markup."@en ;
+    dcterms:title "ENPKG home page"@en ;
+    dcterms:type <https://raw.githubusercontent.com/Koetai/biodiversity-fdp/main/fdp/vocab/access-methods.ttl#web-portal> ;
+    dcat:accessURL <https://enpkg.commons-lab.org/> ;
+    dcat:mediaType <https://www.iana.org/assignments/media-types/text/html> .
+
+<https://raw.githubusercontent.com/Koetai/biodiversity-fdp/main/fdp/enpkg-fdp/dist-enpkg-rdf-vocabulary> a dcat:Distribution ;
+    dcterms:description "How to get it: Documentation of every class and property under https://enpkg.commons-lab.org/kg/ (vocabulary v0.1.0, CC BY-NC-SA 4.0)."@en ;
+    dcterms:title "ENPKG RDF vocabulary"@en ;
+    dcterms:type <https://raw.githubusercontent.com/Koetai/biodiversity-fdp/main/fdp/vocab/access-methods.ttl#web-portal> ;
+    dcat:accessURL <https://enpkg.commons-lab.org/doc/index.html> ;
+    dcat:mediaType <https://www.iana.org/assignments/media-types/text/html> .
+
+<https://raw.githubusercontent.com/Koetai/biodiversity-fdp/main/fdp/enpkg-fdp/dist-enpkg-sparql-endpoint-graphdb> a dcat:Distribution ;
+    dcterms:description "How to get it: SPARQL 1.1 protocol over GET or POST, no key needed. Send Accept: application/sparql-results+json. CORS is open, so browser clients and Comunica work. Main prefix: enpkg: <https://enpkg.commons-lab.org/kg/>."@en ;
+    dcterms:title "ENPKG SPARQL endpoint (GraphDB repository ENPKG)"@en ;
+    dcterms:type <https://raw.githubusercontent.com/Koetai/biodiversity-fdp/main/fdp/vocab/access-methods.ttl#sparql-endpoint> ;
+    dcat:accessService <https://raw.githubusercontent.com/Koetai/biodiversity-fdp/main/fdp/enpkg-fdp/svc-dist-enpkg-sparql-endpoint-graphdb> ;
+    dcat:accessURL <https://enpkg.commons-lab.org/graphdb/repositories/ENPKG> ;
+    dcat:mediaType <https://www.iana.org/assignments/media-types/application/sparql-results+json> .
+
+<https://raw.githubusercontent.com/Koetai/biodiversity-fdp/main/fdp/enpkg-fdp/dist-graphdb-workbench-with-saved> a dcat:Distribution ;
+    dcterms:description "How to get it: Write and run SPARQL in the browser. The paper's example queries are saved: open one with ?savedQueryName=<name>&owner=admin, e.g. count_features_with_same_isdb_and_sirius_annot."@en ;
+    dcterms:title "GraphDB workbench with saved example queries"@en ;
+    dcterms:type <https://raw.githubusercontent.com/Koetai/biodiversity-fdp/main/fdp/vocab/access-methods.ttl#web-portal> ;
+    dcat:accessURL <https://enpkg.commons-lab.org/graphdb/sparql> ;
+    dcat:mediaType <https://www.iana.org/assignments/media-types/text/html> .
+
+<https://raw.githubusercontent.com/Koetai/biodiversity-fdp/main/fdp/enpkg-fdp/enpkg-live> a dcat:Dataset ;
+    dcterms:description "The current ENPKG graph as loaded in the public GraphDB repository. It is updated whenever new samples are processed with the ENPKG workflow, so it is more recent than the Zenodo dumps."@en ;
+    dcterms:license <https://creativecommons.org/publicdomain/zero/1.0/> ;
+    dcterms:publisher <https://raw.githubusercontent.com/Koetai/biodiversity-fdp/main/fdp/enpkg-fdp/publisher-source> ;
+    dcterms:title "ENPKG live graph (GraphDB)"@en ;
+    dcat:distribution <https://raw.githubusercontent.com/Koetai/biodiversity-fdp/main/fdp/enpkg-fdp/dist-enpkg-full-workflow-on-github>,
+        <https://raw.githubusercontent.com/Koetai/biodiversity-fdp/main/fdp/enpkg-fdp/dist-enpkg-home-page>,
+        <https://raw.githubusercontent.com/Koetai/biodiversity-fdp/main/fdp/enpkg-fdp/dist-enpkg-rdf-vocabulary>,
+        <https://raw.githubusercontent.com/Koetai/biodiversity-fdp/main/fdp/enpkg-fdp/dist-enpkg-sparql-endpoint-graphdb>,
+        <https://raw.githubusercontent.com/Koetai/biodiversity-fdp/main/fdp/enpkg-fdp/dist-graphdb-workbench-with-saved> ;
+    dcat:version "live" .
+
+<https://raw.githubusercontent.com/Koetai/biodiversity-fdp/main/fdp/enpkg-fdp/enpkg-v0-1-0> a dcat:Dataset ;
+    dcterms:description "Turtle snapshot of the graph built from the LC-MS analysis and anti-trypanosomatid screening of the 1,600 plant extract library. It is the dataset described in Gaudry et al. 2024, ACS Central Science, https://doi.org/10.1021/acscentsci.3c00800."@en ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcterms:publisher <https://raw.githubusercontent.com/Koetai/biodiversity-fdp/main/fdp/enpkg-fdp/publisher-source> ;
+    dcterms:title "ENPKG from 1,600 plant extracts (RDF dump)"@en ;
+    dcat:distribution <https://raw.githubusercontent.com/Koetai/biodiversity-fdp/main/fdp/enpkg-fdp/dist-enpkg-1-600-plant-extracts-on> ;
+    dcat:version "v0.1.0" .
+
+<https://raw.githubusercontent.com/Koetai/biodiversity-fdp/main/fdp/enpkg-fdp/svc-dist-enpkg-sparql-endpoint-graphdb> a dcat:DataService ;
+    dcterms:conformsTo <https://www.w3.org/TR/sparql11-protocol/> ;
+    dcterms:publisher <https://raw.githubusercontent.com/Koetai/biodiversity-fdp/main/fdp/enpkg-fdp/publisher-source> ;
+    dcterms:title "ENPKG SPARQL endpoint (GraphDB repository ENPKG)"@en ;
+    dcat:endpointURL <https://enpkg.commons-lab.org/graphdb/repositories/ENPKG> .
 
 <https://raw.githubusercontent.com/Koetai/biodiversity-fdp/main/fdp/flair-gg-fdp/> a <http://www.re3data.org/schema/3-0#Repository>,
         fdp-o:MetadataService ;
@@ -1604,6 +1690,17 @@
     dcat:downloadURL <https://www.biodiversitylibrary.org/data/data.zip> ;
     dcat:mediaType <https://www.iana.org/assignments/media-types/application/zip> .
 
+<https://raw.githubusercontent.com/Koetai/biodiversity-fdp/main/fdp/enpkg-fdp/catalog.ttl#catalog> a dcat:Catalog ;
+    dcterms:description "RDF knowledge graph that links natural-product extracts (source taxon, plant part, bioactivity screening results) to their untargeted LC-MS/MS metabolomics features and to the structural (SIRIUS/CSI:FingerID, ISDB) and chemical-class (CANOPUS) annotations computed for each feature, with links out to Wikidata and ChEMBL. It currently holds about 3,860 LC-MS analyses from three MassIVE datasets, including the 1,600 plant extracts of the Pierre Fabre library (MSV000087728) and 337 Korean medicinal plants (MSV000093464)."@en ;
+    dcterms:identifier "https://koetai.github.io/biodiversity-fdp/fdp/enpkg-fdp/catalog.ttl#catalog",
+        "https://raw.githubusercontent.com/Koetai/biodiversity-fdp/main/fdp/enpkg-fdp/catalog.ttl#catalog" ;
+    dcterms:license <https://creativecommons.org/publicdomain/zero/1.0/> ;
+    dcterms:publisher <https://raw.githubusercontent.com/Koetai/biodiversity-fdp/main/fdp/enpkg-fdp/publisher-source> ;
+    dcterms:title "ENPKG - Experimental Natural Products Knowledge Graph"@en ;
+    dcat:dataset <https://raw.githubusercontent.com/Koetai/biodiversity-fdp/main/fdp/enpkg-fdp/enpkg-live>,
+        <https://raw.githubusercontent.com/Koetai/biodiversity-fdp/main/fdp/enpkg-fdp/enpkg-v0-1-0> ;
+    dcat:landingPage <https://enpkg.commons-lab.org/> .
+
 <https://raw.githubusercontent.com/Koetai/biodiversity-fdp/main/fdp/flair-gg-fdp/catalog.ttl#catalog> a dcat:Catalog ;
     dcterms:description "FLAIR-GG makes seed and germplasm banks FAIR without changing their databases: each bank exports CSV templates, YARRRML turns them into RDF following a shared semantic model (germplasm, location, administrative), and each bank runs its own FAIR Data Point and SPARQL endpoints. A Virtual Platform federates queries across all members. Six banks are live; this catalog lists every way to reach them."@en ;
     dcterms:identifier "https://koetai.github.io/biodiversity-fdp/fdp/flair-gg-fdp/catalog.ttl#catalog",
@@ -2014,6 +2111,10 @@
 <https://raw.githubusercontent.com/Koetai/biodiversity-fdp/main/fdp/openstreetmap-fdp/publisher-osmf> a foaf:Organization ;
     foaf:homepage <https://osmfoundation.org> ;
     foaf:name "OpenStreetMap Foundation and contributors"@en .
+
+<https://raw.githubusercontent.com/Koetai/biodiversity-fdp/main/fdp/enpkg-fdp/publisher-source> a foaf:Organization ;
+    foaf:homepage <https://www.unifr.ch/bio/en/groups/allard/> ;
+    foaf:name "COMMONS Lab, University of Fribourg"@en .
 
 <https://raw.githubusercontent.com/Koetai/biodiversity-fdp/main/fdp/flair-gg-fdp/publisher-flairgg> a foaf:Organization ;
     foaf:homepage <https://wilkinsonlab.github.io/FLAIR-GG/> ;
