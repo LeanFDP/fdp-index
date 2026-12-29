@@ -996,6 +996,85 @@
     foaf:homepage <https://ad.informatik.uni-freiburg.de> ;
     foaf:name "University of Freiburg — Chair of Algorithms and Data Structures (QLever)"@en .
 
+<https://raw.githubusercontent.com/Koetai/biodiversity-fdp/main/fdp/geonames-fdp/> a <http://www.re3data.org/schema/3-0#Repository>,
+        fdp-o:MetadataService ;
+    dcterms:identifier "https://koetai.github.io/biodiversity-fdp/fdp/geonames-fdp/catalog.ttl",
+        "https://raw.githubusercontent.com/Koetai/biodiversity-fdp/main/fdp/geonames-fdp/" ;
+    dcterms:modified "2026-11-29"^^xsd:date ;
+    dcterms:publisher <https://raw.githubusercontent.com/Koetai/biodiversity-fdp/main/fdp/geonames-fdp/publisher-curator> ;
+    dcterms:title "GeoNames FAIR Data Point — Data Platter"@en ;
+    fdp-o:hasCatalog <https://raw.githubusercontent.com/Koetai/biodiversity-fdp/main/fdp/geonames-fdp/catalog.ttl#catalog> .
+
+<https://raw.githubusercontent.com/Koetai/biodiversity-fdp/main/fdp/geonames-fdp/catalog.ttl> foaf:primaryTopic <https://raw.githubusercontent.com/Koetai/biodiversity-fdp/main/fdp/geonames-fdp/> .
+
+<https://raw.githubusercontent.com/Koetai/biodiversity-fdp/main/fdp/geonames-fdp/dist-dump> a dcat:Distribution ;
+    dcterms:description "How to get it: download allCountries.zip (or one file per country, cities500/1000/5000/15000, alternateNamesV2, admin codes, hierarchy) from export/dump; daily modifications and deletes files allow incremental sync."@en ;
+    dcterms:format <http://publications.europa.eu/resource/authority/file-type/ZIP> ;
+    dcterms:modified "2026-10-06"^^xsd:date ;
+    dcterms:title "GeoNames daily dump — tab-delimited"@en ;
+    dcterms:type <https://raw.githubusercontent.com/Koetai/biodiversity-fdp/main/fdp/vocab/access-methods.ttl#bulk-download> ;
+    dcat:accessURL <https://download.geonames.org/export/dump/> ;
+    dcat:downloadURL <https://download.geonames.org/export/dump/allCountries.zip> ;
+    dcat:mediaType <https://www.iana.org/assignments/media-types/application/zip> .
+
+<https://raw.githubusercontent.com/Koetai/biodiversity-fdp/main/fdp/geonames-fdp/dist-ontology> a dcat:Distribution ;
+    dcterms:description "How to get it: the ontology documentation and OWL file define gn:Feature, gn:featureClass, gn:parentFeature and friends used by the RDF dump and sws.geonames.org URIs."@en ;
+    dcterms:title "GeoNames ontology (gn:)"@en ;
+    dcterms:type <https://raw.githubusercontent.com/Koetai/biodiversity-fdp/main/fdp/vocab/access-methods.ttl#web-portal> ;
+    dcat:accessURL <https://www.geonames.org/ontology/documentation.html> ;
+    dcat:mediaType <https://www.iana.org/assignments/media-types/text/html> .
+
+<https://raw.githubusercontent.com/Koetai/biodiversity-fdp/main/fdp/geonames-fdp/dist-rdf-dump> a dcat:Distribution ;
+    dcterms:description "How to get it: download the zip (about 740 MB); one RDF/XML document per line, using the GeoNames ontology. NB this file was last regenerated on 2020-02-14, so it lags the tab-delimited dump."@en ;
+    dcterms:format <http://publications.europa.eu/resource/authority/file-type/ZIP> ;
+    dcterms:modified "2020-02-14"^^xsd:date ;
+    dcterms:title "GeoNames RDF dump — all-geonames-rdf.zip"@en ;
+    dcterms:type <https://raw.githubusercontent.com/Koetai/biodiversity-fdp/main/fdp/vocab/access-methods.ttl#rdf-dump> ;
+    dcat:accessURL <https://download.geonames.org/> ;
+    dcat:downloadURL <https://download.geonames.org/all-geonames-rdf.zip> ;
+    dcat:mediaType <https://www.iana.org/assignments/media-types/application/zip> .
+
+<https://raw.githubusercontent.com/Koetai/biodiversity-fdp/main/fdp/geonames-fdp/dist-web> a dcat:Distribution ;
+    dcterms:description "How to get it: search by name; each feature has a URI https://sws.geonames.org/ID/ that also dereferences to RDF."@en ;
+    dcterms:title "geonames.org — search and feature pages"@en ;
+    dcterms:type <https://raw.githubusercontent.com/Koetai/biodiversity-fdp/main/fdp/vocab/access-methods.ttl#web-portal> ;
+    dcat:accessURL <https://www.geonames.org> ;
+    dcat:mediaType <https://www.iana.org/assignments/media-types/text/html> .
+
+<https://raw.githubusercontent.com/Koetai/biodiversity-fdp/main/fdp/geonames-fdp/dist-ws> a dcat:Distribution ;
+    dcterms:description "How to get it: register a free username, enable web services in your account, then GET http://api.geonames.org/searchJSON?q=...&username=NAME (also findNearbyJSON, countrySubdivisionJSON, hierarchyJSON; 10 000 credits/day)."@en ;
+    dcterms:format <http://publications.europa.eu/resource/authority/file-type/JSON> ;
+    dcterms:title "GeoNames web services — JSON / XML"@en ;
+    dcterms:type <https://raw.githubusercontent.com/Koetai/biodiversity-fdp/main/fdp/vocab/access-methods.ttl#rest-api> ;
+    dcat:accessService <https://raw.githubusercontent.com/Koetai/biodiversity-fdp/main/fdp/geonames-fdp/svc-ws> ;
+    dcat:accessURL <https://www.geonames.org/export/ws-overview.html> ;
+    dcat:mediaType <https://www.iana.org/assignments/media-types/application/json> .
+
+<https://raw.githubusercontent.com/Koetai/biodiversity-fdp/main/fdp/geonames-fdp/geonames-gazetteer> a dcat:Dataset ;
+    dcterms:description "Daily-updated gazetteer (allCountries dump refreshed 2026-10-06)."@en ;
+    dcterms:identifier "GeoNames" ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcterms:modified "2026-10-06"^^xsd:date ;
+    dcterms:publisher <https://raw.githubusercontent.com/Koetai/biodiversity-fdp/main/fdp/geonames-fdp/publisher-geonames> ;
+    dcterms:title "GeoNames gazetteer"@en ;
+    dcat:distribution <https://raw.githubusercontent.com/Koetai/biodiversity-fdp/main/fdp/geonames-fdp/dist-dump>,
+        <https://raw.githubusercontent.com/Koetai/biodiversity-fdp/main/fdp/geonames-fdp/dist-ontology>,
+        <https://raw.githubusercontent.com/Koetai/biodiversity-fdp/main/fdp/geonames-fdp/dist-rdf-dump>,
+        <https://raw.githubusercontent.com/Koetai/biodiversity-fdp/main/fdp/geonames-fdp/dist-web>,
+        <https://raw.githubusercontent.com/Koetai/biodiversity-fdp/main/fdp/geonames-fdp/dist-ws> ;
+    dcat:landingPage <https://www.geonames.org> ;
+    dcat:version "2026-10-06" .
+
+<https://raw.githubusercontent.com/Koetai/biodiversity-fdp/main/fdp/geonames-fdp/publisher-curator> a foaf:Person ;
+    foaf:homepage <https://orcid.org/0000-0001-9773-4008> ;
+    foaf:name "Andra Waagmeester" .
+
+<https://raw.githubusercontent.com/Koetai/biodiversity-fdp/main/fdp/geonames-fdp/svc-ws> a dcat:DataService ;
+    dcterms:publisher <https://raw.githubusercontent.com/Koetai/biodiversity-fdp/main/fdp/geonames-fdp/publisher-geonames> ;
+    dcterms:title "GeoNames web services"@en ;
+    dcat:endpointDescription <https://www.geonames.org/export/ws-overview.html> ;
+    dcat:endpointURL <http://api.geonames.org/> .
+
 <https://raw.githubusercontent.com/Koetai/biodiversity-fdp/main/fdp/inaturalist-fdp/> a <http://www.re3data.org/schema/3-0#Repository>,
         fdp-o:MetadataService ;
     dcterms:identifier "https://koetai.github.io/biodiversity-fdp/fdp/inaturalist-fdp/catalog.ttl",
@@ -1139,6 +1218,169 @@
     dcterms:title "AWS S3 bucket inaturalist-open-data (us-east-1, no sign-in)"@en ;
     dcat:endpointDescription <https://github.com/inaturalist/inaturalist-open-data> ;
     dcat:endpointURL <https://inaturalist-open-data.s3.amazonaws.com/> .
+
+<https://raw.githubusercontent.com/Koetai/biodiversity-fdp/main/fdp/openstreetmap-fdp/> a <http://www.re3data.org/schema/3-0#Repository>,
+        fdp-o:MetadataService ;
+    dcterms:identifier "https://koetai.github.io/biodiversity-fdp/fdp/openstreetmap-fdp/catalog.ttl",
+        "https://raw.githubusercontent.com/Koetai/biodiversity-fdp/main/fdp/openstreetmap-fdp/" ;
+    dcterms:modified "2026-11-29"^^xsd:date ;
+    dcterms:publisher <https://raw.githubusercontent.com/Koetai/biodiversity-fdp/main/fdp/openstreetmap-fdp/publisher-curator> ;
+    dcterms:title "OpenStreetMap FAIR Data Point — Data Platter"@en ;
+    fdp-o:hasCatalog <https://raw.githubusercontent.com/Koetai/biodiversity-fdp/main/fdp/openstreetmap-fdp/catalog.ttl#catalog> .
+
+<https://raw.githubusercontent.com/Koetai/biodiversity-fdp/main/fdp/openstreetmap-fdp/catalog.ttl> foaf:primaryTopic <https://raw.githubusercontent.com/Koetai/biodiversity-fdp/main/fdp/openstreetmap-fdp/> .
+
+<https://raw.githubusercontent.com/Koetai/biodiversity-fdp/main/fdp/openstreetmap-fdp/dist-live-api06> a dcat:Distribution ;
+    dcterms:description "How to get it: GET https://api.openstreetmap.org/api/0.6/way/ID/full or map?bbox=...; meant for editors, not bulk reads (use Overpass or planet files instead)."@en ;
+    dcterms:format <http://publications.europa.eu/resource/authority/file-type/XML> ;
+    dcterms:title "OSM editing API 0.6 — OSM XML / JSON"@en ;
+    dcterms:type <https://raw.githubusercontent.com/Koetai/biodiversity-fdp/main/fdp/vocab/access-methods.ttl#rest-api> ;
+    dcat:accessService <https://raw.githubusercontent.com/Koetai/biodiversity-fdp/main/fdp/openstreetmap-fdp/svc-api06> ;
+    dcat:accessURL <https://wiki.openstreetmap.org/wiki/API_v0.6> ;
+    dcat:mediaType <https://www.iana.org/assignments/media-types/application/xml> .
+
+<https://raw.githubusercontent.com/Koetai/biodiversity-fdp/main/fdp/openstreetmap-fdp/dist-live-diffs> a dcat:Distribution ;
+    dcterms:description "How to get it: apply the osmChange files with osmium apply-changes or pyosmium-up-to-date to keep a planet or extract current."@en ;
+    dcterms:title "Replication diffs — minutely, hourly, daily (osmChange)"@en ;
+    dcterms:type <https://raw.githubusercontent.com/Koetai/biodiversity-fdp/main/fdp/vocab/access-methods.ttl#change-feed> ;
+    dcat:accessURL <https://planet.openstreetmap.org/replication/minute/> ;
+    dcat:mediaType <https://www.iana.org/assignments/media-types/application/gzip> .
+
+<https://raw.githubusercontent.com/Koetai/biodiversity-fdp/main/fdp/openstreetmap-fdp/dist-live-nominatim> a dcat:Distribution ;
+    dcterms:description "How to get it: GET https://nominatim.openstreetmap.org/search?q=PLACE&format=jsonv2 or /reverse?lat=..&lon=..; max 1 request/second with a descriptive User-Agent."@en ;
+    dcterms:title "Nominatim — geocoding and reverse geocoding"@en ;
+    dcterms:type <https://raw.githubusercontent.com/Koetai/biodiversity-fdp/main/fdp/vocab/access-methods.ttl#rest-api> ;
+    dcat:accessURL <https://nominatim.openstreetmap.org/ui/search.html> ;
+    dcat:mediaType <https://www.iana.org/assignments/media-types/application/json> .
+
+<https://raw.githubusercontent.com/Koetai/biodiversity-fdp/main/fdp/openstreetmap-fdp/dist-live-overpass> a dcat:Distribution ;
+    dcterms:description "How to get it: POST an Overpass QL query, e.g. nwr[boundary=protected_area](area) ; out geom; to the interpreter, or try it in overpass-turbo.eu. Near-real-time, JSON or XML output."@en ;
+    dcterms:title "Overpass API — tag and area queries"@en ;
+    dcterms:type <https://raw.githubusercontent.com/Koetai/biodiversity-fdp/main/fdp/vocab/access-methods.ttl#rest-api> ;
+    dcat:accessService <https://raw.githubusercontent.com/Koetai/biodiversity-fdp/main/fdp/openstreetmap-fdp/svc-overpass> ;
+    dcat:accessURL <https://wiki.openstreetmap.org/wiki/Overpass_API> ;
+    dcat:mediaType <https://www.iana.org/assignments/media-types/application/json> .
+
+<https://raw.githubusercontent.com/Koetai/biodiversity-fdp/main/fdp/openstreetmap-fdp/dist-live-web> a dcat:Distribution ;
+    dcterms:description "How to get it: browse the map; every object has a page such as https://www.openstreetmap.org/way/ID with tags and history. Use Export for a small bounding box."@en ;
+    dcterms:title "openstreetmap.org — map, search and object pages"@en ;
+    dcterms:type <https://raw.githubusercontent.com/Koetai/biodiversity-fdp/main/fdp/vocab/access-methods.ttl#web-portal> ;
+    dcat:accessURL <https://www.openstreetmap.org> ;
+    dcat:mediaType <https://www.iana.org/assignments/media-types/text/html> .
+
+<https://raw.githubusercontent.com/Koetai/biodiversity-fdp/main/fdp/openstreetmap-fdp/dist-planet-aws-orc> a dcat:Distribution ;
+    dcterms:description "How to get it: s3://osm-pds/planet/planet-latest.orc with --no-sign-request (refreshed 2026-10-02); query with Athena or Spark without downloading."@en ;
+    dcterms:format "Apache ORC" ;
+    dcterms:title "Planet on AWS Open Data — ORC (osm-pds)"@en ;
+    dcterms:type <https://raw.githubusercontent.com/Koetai/biodiversity-fdp/main/fdp/vocab/access-methods.ttl#cloud-object-storage> ;
+    dcat:accessService <https://raw.githubusercontent.com/Koetai/biodiversity-fdp/main/fdp/openstreetmap-fdp/svc-osm-s3> ;
+    dcat:accessURL <https://registry.opendata.aws/osm/> ;
+    dcat:downloadURL <https://osm-pds.s3.amazonaws.com/planet/planet-latest.orc> .
+
+<https://raw.githubusercontent.com/Koetai/biodiversity-fdp/main/fdp/openstreetmap-fdp/dist-planet-geofabrik> a dcat:Distribution ;
+    dcterms:description "How to get it: download a continent, country or region as .osm.pbf or shapefile, updated daily; much smaller than the planet."@en ;
+    dcterms:format "OSM PBF" ;
+    dcterms:title "Geofabrik regional extracts"@en ;
+    dcterms:type <https://raw.githubusercontent.com/Koetai/biodiversity-fdp/main/fdp/vocab/access-methods.ttl#bulk-download> ;
+    dcat:accessURL <https://download.geofabrik.de/> .
+
+<https://raw.githubusercontent.com/Koetai/biodiversity-fdp/main/fdp/openstreetmap-fdp/dist-planet-pbf> a dcat:Distribution ;
+    dcterms:description "How to get it: download via HTTPS from a mirror or the .torrent next to it (about 80 GB); process with osmium, osmosis or pyosmium."@en ;
+    dcterms:format "OSM PBF" ;
+    dcterms:title "Planet — OSM PBF"@en ;
+    dcterms:type <https://raw.githubusercontent.com/Koetai/biodiversity-fdp/main/fdp/vocab/access-methods.ttl#bulk-download> ;
+    dcat:accessURL <https://planet.openstreetmap.org/pbf/> ;
+    dcat:downloadURL <https://planet.openstreetmap.org/pbf/planet-260928.osm.pbf> .
+
+<https://raw.githubusercontent.com/Koetai/biodiversity-fdp/main/fdp/openstreetmap-fdp/dist-planet-xml> a dcat:Distribution ;
+    dcterms:description "How to get it: same content as the PBF in XML, bzip2-compressed; slower to process, use only if your tooling needs XML."@en ;
+    dcterms:format <http://publications.europa.eu/resource/authority/file-type/BZIP2> ;
+    dcterms:title "Planet — OSM XML (bzip2)"@en ;
+    dcterms:type <https://raw.githubusercontent.com/Koetai/biodiversity-fdp/main/fdp/vocab/access-methods.ttl#bulk-download> ;
+    dcat:accessURL <https://planet.openstreetmap.org/planet/> ;
+    dcat:downloadURL <https://planet.openstreetmap.org/planet/planet-latest.osm.bz2> ;
+    dcat:mediaType <https://www.iana.org/assignments/media-types/application/x-bzip2> .
+
+<https://raw.githubusercontent.com/Koetai/biodiversity-fdp/main/fdp/openstreetmap-fdp/dist-rdf-dumps> a dcat:Distribution ;
+    dcterms:description "How to get it: download prebuilt .ttl.bz2 files for the planet or per region from osm2rdf.cs.uni-freiburg.de and load them into any triple store."@en ;
+    dcterms:format <http://publications.europa.eu/resource/authority/file-type/RDF_TURTLE> ;
+    dcterms:title "osm2rdf Turtle extracts"@en ;
+    dcterms:type <https://raw.githubusercontent.com/Koetai/biodiversity-fdp/main/fdp/vocab/access-methods.ttl#rdf-dump> ;
+    dcat:accessURL <https://osm2rdf.cs.uni-freiburg.de/> ;
+    dcat:mediaType <https://www.iana.org/assignments/media-types/text/turtle> .
+
+<https://raw.githubusercontent.com/Koetai/biodiversity-fdp/main/fdp/openstreetmap-fdp/dist-rdf-qlever> a dcat:Distribution ;
+    dcterms:description "How to get it: SPARQL at https://qlever.dev/api/osm-planet (UI qlever.dev/osm-planet). Prefixes osmkey: for tags, geo:hasGeometry/geo:asWKT for geometry, ogc:sfContains for containment; projecting a WKT column shows a map."@en ;
+    dcterms:title "OSM planet RDF on QLever — SPARQL"@en ;
+    dcterms:type <https://raw.githubusercontent.com/Koetai/biodiversity-fdp/main/fdp/vocab/access-methods.ttl#sparql-endpoint> ;
+    dcat:accessService <https://raw.githubusercontent.com/Koetai/biodiversity-fdp/main/fdp/openstreetmap-fdp/svc-qlever-osm> ;
+    dcat:accessURL <https://qlever.dev/osm-planet> ;
+    dcat:mediaType <https://www.iana.org/assignments/media-types/application/sparql-results+json> .
+
+<https://raw.githubusercontent.com/Koetai/biodiversity-fdp/main/fdp/openstreetmap-fdp/dist-rdf-tool> a dcat:Distribution ;
+    dcterms:description "How to get it: build or docker-run osm2rdf on a planet or Geofabrik extract to produce your own Turtle with the same schema."@en ;
+    dcterms:title "osm2rdf — convert any PBF yourself"@en ;
+    dcterms:type <https://raw.githubusercontent.com/Koetai/biodiversity-fdp/main/fdp/vocab/access-methods.ttl#source-repository> ;
+    dcat:accessURL <https://github.com/ad-freiburg/osm2rdf> .
+
+<https://raw.githubusercontent.com/Koetai/biodiversity-fdp/main/fdp/openstreetmap-fdp/osm-live> a dcat:Dataset ;
+    dcterms:description "The continuously edited OSM database, reachable through the editing API, read-only query services and minutely change feeds."@en ;
+    dcterms:identifier "OSM-live" ;
+    dcterms:license <https://opendatacommons.org/licenses/odbl/1-0/> ;
+    dcterms:publisher <https://raw.githubusercontent.com/Koetai/biodiversity-fdp/main/fdp/openstreetmap-fdp/publisher-osmf> ;
+    dcterms:title "OpenStreetMap — live database"@en ;
+    dcat:distribution <https://raw.githubusercontent.com/Koetai/biodiversity-fdp/main/fdp/openstreetmap-fdp/dist-live-api06>,
+        <https://raw.githubusercontent.com/Koetai/biodiversity-fdp/main/fdp/openstreetmap-fdp/dist-live-diffs>,
+        <https://raw.githubusercontent.com/Koetai/biodiversity-fdp/main/fdp/openstreetmap-fdp/dist-live-nominatim>,
+        <https://raw.githubusercontent.com/Koetai/biodiversity-fdp/main/fdp/openstreetmap-fdp/dist-live-overpass>,
+        <https://raw.githubusercontent.com/Koetai/biodiversity-fdp/main/fdp/openstreetmap-fdp/dist-live-web> ;
+    dcat:landingPage <https://www.openstreetmap.org> ;
+    dcat:version "live (described 2026-10-06)" .
+
+<https://raw.githubusercontent.com/Koetai/biodiversity-fdp/main/fdp/openstreetmap-fdp/osm-rdf> a dcat:Dataset ;
+    dcterms:description "The planet converted to RDF by osm2rdf (University of Freiburg): every node, way and relation with its tags, WKT geometries and precomputed GeoSPARQL relations (ogc:sfContains, ogc:sfIntersects)."@en ;
+    dcterms:identifier "OSM-RDF-osm2rdf" ;
+    dcterms:license <https://opendatacommons.org/licenses/odbl/1-0/> ;
+    dcterms:publisher <https://raw.githubusercontent.com/Koetai/biodiversity-fdp/main/fdp/openstreetmap-fdp/publisher-freiburg> ;
+    dcterms:title "OpenStreetMap as RDF (osm2rdf)"@en ;
+    dcat:distribution <https://raw.githubusercontent.com/Koetai/biodiversity-fdp/main/fdp/openstreetmap-fdp/dist-rdf-dumps>,
+        <https://raw.githubusercontent.com/Koetai/biodiversity-fdp/main/fdp/openstreetmap-fdp/dist-rdf-qlever>,
+        <https://raw.githubusercontent.com/Koetai/biodiversity-fdp/main/fdp/openstreetmap-fdp/dist-rdf-tool> ;
+    dcat:landingPage <https://github.com/ad-freiburg/osm2rdf> ;
+    dcat:version "rolling (described 2026-10-06)" ;
+    prov:wasDerivedFrom <https://raw.githubusercontent.com/Koetai/biodiversity-fdp/main/fdp/openstreetmap-fdp/osm-planet-2026-09-28> .
+
+<https://raw.githubusercontent.com/Koetai/biodiversity-fdp/main/fdp/openstreetmap-fdp/publisher-aws> a foaf:Organization ;
+    foaf:homepage <https://aws.amazon.com/opendata/> ;
+    foaf:name "Amazon Web Services — Open Data Sponsorship Program"@en .
+
+<https://raw.githubusercontent.com/Koetai/biodiversity-fdp/main/fdp/openstreetmap-fdp/publisher-curator> a foaf:Person ;
+    foaf:homepage <https://orcid.org/0000-0001-9773-4008> ;
+    foaf:name "Andra Waagmeester" .
+
+<https://raw.githubusercontent.com/Koetai/biodiversity-fdp/main/fdp/openstreetmap-fdp/svc-api06> a dcat:DataService ;
+    dcterms:publisher <https://raw.githubusercontent.com/Koetai/biodiversity-fdp/main/fdp/openstreetmap-fdp/publisher-osmf> ;
+    dcterms:title "OSM API 0.6"@en ;
+    dcat:endpointDescription <https://api.openstreetmap.org/api/0.6/capabilities> ;
+    dcat:endpointURL <https://api.openstreetmap.org/api/0.6/> .
+
+<https://raw.githubusercontent.com/Koetai/biodiversity-fdp/main/fdp/openstreetmap-fdp/svc-osm-s3> a dcat:DataService ;
+    dcterms:conformsTo <https://docs.aws.amazon.com/AmazonS3/latest/API/Welcome.html> ;
+    dcterms:publisher <https://raw.githubusercontent.com/Koetai/biodiversity-fdp/main/fdp/openstreetmap-fdp/publisher-aws> ;
+    dcterms:title "AWS S3 bucket osm-pds (us-east-1)"@en ;
+    dcat:endpointURL <https://osm-pds.s3.amazonaws.com/> .
+
+<https://raw.githubusercontent.com/Koetai/biodiversity-fdp/main/fdp/openstreetmap-fdp/svc-overpass> a dcat:DataService ;
+    dcterms:title "Overpass API (main instance)"@en ;
+    dcat:endpointDescription <https://wiki.openstreetmap.org/wiki/Overpass_API> ;
+    dcat:endpointURL <https://overpass-api.de/api/interpreter> .
+
+<https://raw.githubusercontent.com/Koetai/biodiversity-fdp/main/fdp/openstreetmap-fdp/svc-qlever-osm> a dcat:DataService ;
+    dcterms:conformsTo <https://www.w3.org/TR/sparql11-protocol/> ;
+    dcterms:publisher <https://raw.githubusercontent.com/Koetai/biodiversity-fdp/main/fdp/openstreetmap-fdp/publisher-freiburg> ;
+    dcterms:title "QLever SPARQL endpoint — osm-planet"@en ;
+    dcat:endpointDescription <https://qlever.dev/osm-planet> ;
+    dcat:endpointURL <https://qlever.dev/api/osm-planet> .
 
 <https://raw.githubusercontent.com/Koetai/biodiversity-fdp/main/fdp/plazi-fdp/> a <http://www.re3data.org/schema/3-0#Repository>,
         fdp-o:MetadataService ;
@@ -1285,6 +1527,126 @@
     dcterms:title "Zenodo REST API"@en ;
     dcat:endpointDescription <https://developers.zenodo.org/> ;
     dcat:endpointURL <https://zenodo.org/api/> .
+
+<https://raw.githubusercontent.com/Koetai/biodiversity-fdp/main/fdp/uniprot-fdp/> a <http://www.re3data.org/schema/3-0#Repository>,
+        fdp-o:MetadataService ;
+    dcterms:identifier "https://koetai.github.io/biodiversity-fdp/fdp/uniprot-fdp/catalog.ttl",
+        "https://raw.githubusercontent.com/Koetai/biodiversity-fdp/main/fdp/uniprot-fdp/" ;
+    dcterms:modified "2026-11-29"^^xsd:date ;
+    dcterms:publisher <https://raw.githubusercontent.com/Koetai/biodiversity-fdp/main/fdp/uniprot-fdp/publisher-curator> ;
+    dcterms:title "UniProt FAIR Data Point — Data Platter"@en ;
+    fdp-o:hasCatalog <https://raw.githubusercontent.com/Koetai/biodiversity-fdp/main/fdp/uniprot-fdp/catalog.ttl#catalog> .
+
+<https://raw.githubusercontent.com/Koetai/biodiversity-fdp/main/fdp/uniprot-fdp/catalog.ttl> foaf:primaryTopic <https://raw.githubusercontent.com/Koetai/biodiversity-fdp/main/fdp/uniprot-fdp/> .
+
+<https://raw.githubusercontent.com/Koetai/biodiversity-fdp/main/fdp/uniprot-fdp/dist-ftp-flat> a dcat:Distribution ;
+    dcterms:description "How to get it: wget the files under current_release/knowledgebase/complete/ (uniprot_sprot.dat.gz, uniprot_sprot.xml.gz, uniprot_sprot.fasta.gz and the much larger TrEMBL equivalents)."@en ;
+    dcterms:format <http://publications.europa.eu/resource/authority/file-type/GZIP> ;
+    dcterms:title "UniProtKB bulk files — flat text, XML, FASTA"@en ;
+    dcterms:type <https://raw.githubusercontent.com/Koetai/biodiversity-fdp/main/fdp/vocab/access-methods.ttl#bulk-download> ;
+    dcat:accessURL <https://ftp.uniprot.org/pub/databases/uniprot/current_release/knowledgebase/complete/> ;
+    dcat:downloadURL <https://ftp.uniprot.org/pub/databases/uniprot/current_release/knowledgebase/complete/uniprot_sprot.fasta.gz> ;
+    dcat:mediaType <https://www.iana.org/assignments/media-types/application/gzip> .
+
+<https://raw.githubusercontent.com/Koetai/biodiversity-fdp/main/fdp/uniprot-fdp/dist-previous-ftp> a dcat:Distribution ;
+    dcterms:description "How to get it: wget from previous_releases/release-YYYY_NN/ (knowledgebase, uniref, uniparc tarballs)."@en ;
+    dcterms:title "UniProt previous_releases FTP"@en ;
+    dcterms:type <https://raw.githubusercontent.com/Koetai/biodiversity-fdp/main/fdp/vocab/access-methods.ttl#bulk-download> ;
+    dcat:accessURL <https://ftp.uniprot.org/pub/databases/uniprot/previous_releases/> ;
+    dcat:mediaType <https://www.iana.org/assignments/media-types/application/gzip> .
+
+<https://raw.githubusercontent.com/Koetai/biodiversity-fdp/main/fdp/uniprot-fdp/dist-proteins-api> a dcat:Distribution ;
+    dcterms:description "How to get it: REST access to UniProt entries plus features, variation and proteomics mapped to the protein, e.g. GET https://www.ebi.ac.uk/proteins/api/proteins/ACCESSION."@en ;
+    dcterms:title "EBI Proteins API"@en ;
+    dcterms:type <https://raw.githubusercontent.com/Koetai/biodiversity-fdp/main/fdp/vocab/access-methods.ttl#rest-api> ;
+    dcat:accessURL <https://www.ebi.ac.uk/proteins/api/doc/> ;
+    dcat:mediaType <https://www.iana.org/assignments/media-types/application/json> .
+
+<https://raw.githubusercontent.com/Koetai/biodiversity-fdp/main/fdp/uniprot-fdp/dist-qlever> a dcat:Distribution ;
+    dcterms:description "How to get it: SPARQL at https://qlever.dev/api/uniprot (UI qlever.dev/uniprot); same RDF as the official endpoint, loaded on the QLever instance that also hosts GBIF and Wikidata, so federated SERVICE joins stay inside one engine. Release loaded is not stated by the endpoint."@en ;
+    dcterms:title "UniProt RDF on QLever"@en ;
+    dcterms:type <https://raw.githubusercontent.com/Koetai/biodiversity-fdp/main/fdp/vocab/access-methods.ttl#sparql-endpoint> ;
+    dcat:accessService <https://raw.githubusercontent.com/Koetai/biodiversity-fdp/main/fdp/uniprot-fdp/svc-qlever> ;
+    dcat:accessURL <https://qlever.dev/uniprot> ;
+    dcat:mediaType <https://www.iana.org/assignments/media-types/application/sparql-results+json> ;
+    prov:wasDerivedFrom <https://raw.githubusercontent.com/Koetai/biodiversity-fdp/main/fdp/uniprot-fdp/dist-ftp-rdf> .
+
+<https://raw.githubusercontent.com/Koetai/biodiversity-fdp/main/fdp/uniprot-fdp/dist-rest> a dcat:Distribution ;
+    dcterms:description "How to get it: GET https://rest.uniprot.org/uniprotkb/search?query=organism_id:9606&format=tsv&fields=accession,gene_names ; use /stream for whole result sets and /idmapping for identifier conversion."@en ;
+    dcterms:format <http://publications.europa.eu/resource/authority/file-type/JSON> ;
+    dcterms:title "UniProt REST API"@en ;
+    dcterms:type <https://raw.githubusercontent.com/Koetai/biodiversity-fdp/main/fdp/vocab/access-methods.ttl#rest-api> ;
+    dcat:accessService <https://raw.githubusercontent.com/Koetai/biodiversity-fdp/main/fdp/uniprot-fdp/svc-rest> ;
+    dcat:accessURL <https://www.uniprot.org/help/api> ;
+    dcat:mediaType <https://www.iana.org/assignments/media-types/application/json> .
+
+<https://raw.githubusercontent.com/Koetai/biodiversity-fdp/main/fdp/uniprot-fdp/dist-sparql> a dcat:Distribution ;
+    dcterms:description "How to get it: SPARQL 1.1 at https://sparql.uniprot.org/sparql, always the current release; core vocabulary up: = http://purl.uniprot.org/core/."@en ;
+    dcterms:title "UniProt SPARQL endpoint (official)"@en ;
+    dcterms:type <https://raw.githubusercontent.com/Koetai/biodiversity-fdp/main/fdp/vocab/access-methods.ttl#sparql-endpoint> ;
+    dcat:accessService <https://raw.githubusercontent.com/Koetai/biodiversity-fdp/main/fdp/uniprot-fdp/svc-sparql> ;
+    dcat:accessURL <https://sparql.uniprot.org/sparql> ;
+    dcat:mediaType <https://www.iana.org/assignments/media-types/application/sparql-results+json> .
+
+<https://raw.githubusercontent.com/Koetai/biodiversity-fdp/main/fdp/uniprot-fdp/dist-web> a dcat:Distribution ;
+    dcterms:description "How to get it: query builder and entry pages at https://www.uniprot.org/uniprotkb/ACCESSION; every result list has a download button (FASTA, TSV, JSON, XML, RDF)."@en ;
+    dcterms:title "uniprot.org — search and entry pages"@en ;
+    dcterms:type <https://raw.githubusercontent.com/Koetai/biodiversity-fdp/main/fdp/vocab/access-methods.ttl#web-portal> ;
+    dcat:accessURL <https://www.uniprot.org> ;
+    dcat:mediaType <https://www.iana.org/assignments/media-types/text/html> .
+
+<https://raw.githubusercontent.com/Koetai/biodiversity-fdp/main/fdp/uniprot-fdp/publisher-curator> a foaf:Person ;
+    foaf:homepage <https://orcid.org/0000-0001-9773-4008> ;
+    foaf:name "Andra Waagmeester" .
+
+<https://raw.githubusercontent.com/Koetai/biodiversity-fdp/main/fdp/uniprot-fdp/publisher-freiburg> a foaf:Organization ;
+    foaf:homepage <https://ad.informatik.uni-freiburg.de> ;
+    foaf:name "University of Freiburg — Chair of Algorithms and Data Structures (QLever)"@en .
+
+<https://raw.githubusercontent.com/Koetai/biodiversity-fdp/main/fdp/uniprot-fdp/svc-qlever> a dcat:DataService ;
+    dcterms:conformsTo <https://www.w3.org/TR/sparql11-protocol/> ;
+    dcterms:publisher <https://raw.githubusercontent.com/Koetai/biodiversity-fdp/main/fdp/uniprot-fdp/publisher-freiburg> ;
+    dcterms:title "QLever SPARQL endpoint — uniprot"@en ;
+    dcat:endpointDescription <https://qlever.dev/uniprot> ;
+    dcat:endpointURL <https://qlever.dev/api/uniprot> .
+
+<https://raw.githubusercontent.com/Koetai/biodiversity-fdp/main/fdp/uniprot-fdp/svc-rest> a dcat:DataService ;
+    dcterms:publisher <https://raw.githubusercontent.com/Koetai/biodiversity-fdp/main/fdp/uniprot-fdp/publisher-uniprot> ;
+    dcterms:title "UniProt REST API"@en ;
+    dcat:endpointDescription <https://rest.uniprot.org/beta/docs/> ;
+    dcat:endpointURL <https://rest.uniprot.org/> .
+
+<https://raw.githubusercontent.com/Koetai/biodiversity-fdp/main/fdp/uniprot-fdp/svc-sparql> a dcat:DataService ;
+    dcterms:conformsTo <https://www.w3.org/TR/sparql11-protocol/> ;
+    dcterms:publisher <https://raw.githubusercontent.com/Koetai/biodiversity-fdp/main/fdp/uniprot-fdp/publisher-uniprot> ;
+    dcterms:title "UniProt SPARQL endpoint"@en ;
+    dcat:endpointURL <https://sparql.uniprot.org/sparql> .
+
+<https://raw.githubusercontent.com/Koetai/biodiversity-fdp/main/fdp/uniprot-fdp/uniprot-2026-03> a dcat:Dataset ;
+    dcterms:description "Current release, published 2 September 2026."@en ;
+    dcterms:identifier "UniProt-2026_03" ;
+    dcterms:issued "2026-09-02"^^xsd:date ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcterms:publisher <https://raw.githubusercontent.com/Koetai/biodiversity-fdp/main/fdp/uniprot-fdp/publisher-uniprot> ;
+    dcterms:title "UniProt release 2026_03"@en ;
+    dcat:distribution <https://raw.githubusercontent.com/Koetai/biodiversity-fdp/main/fdp/uniprot-fdp/dist-ftp-flat>,
+        <https://raw.githubusercontent.com/Koetai/biodiversity-fdp/main/fdp/uniprot-fdp/dist-ftp-rdf>,
+        <https://raw.githubusercontent.com/Koetai/biodiversity-fdp/main/fdp/uniprot-fdp/dist-proteins-api>,
+        <https://raw.githubusercontent.com/Koetai/biodiversity-fdp/main/fdp/uniprot-fdp/dist-qlever>,
+        <https://raw.githubusercontent.com/Koetai/biodiversity-fdp/main/fdp/uniprot-fdp/dist-rest>,
+        <https://raw.githubusercontent.com/Koetai/biodiversity-fdp/main/fdp/uniprot-fdp/dist-sparql>,
+        <https://raw.githubusercontent.com/Koetai/biodiversity-fdp/main/fdp/uniprot-fdp/dist-web> ;
+    dcat:landingPage <https://www.uniprot.org> ;
+    dcat:version "2026_03" .
+
+<https://raw.githubusercontent.com/Koetai/biodiversity-fdp/main/fdp/uniprot-fdp/uniprot-previous> a dcat:Dataset ;
+    dcterms:description "Archived releases (latest archived: 2026_02, 2026_01) for reproducing earlier analyses."@en ;
+    dcterms:identifier "UniProt-previous-releases" ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcterms:publisher <https://raw.githubusercontent.com/Koetai/biodiversity-fdp/main/fdp/uniprot-fdp/publisher-uniprot> ;
+    dcterms:title "UniProt previous releases"@en ;
+    dcat:distribution <https://raw.githubusercontent.com/Koetai/biodiversity-fdp/main/fdp/uniprot-fdp/dist-previous-ftp> ;
+    dcat:version "archive" .
 
 <https://raw.githubusercontent.com/Koetai/biodiversity-fdp/main/fdp/bhl-fdp/bhl-koetai-rdf> a dcat:Dataset ;
     dcterms:description "RDF conversion of the BHL data.zip export (items, titles, creators, parts, subjects, page-level scientific-name mentions), loaded in QLever on koetai.semscape.org."@en ;
@@ -1544,6 +1906,19 @@
     dcterms:title "S3 bucket gbif-open-data-us-east-1 (N. Virginia)"@en ;
     dcat:endpointURL <https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/> .
 
+<https://raw.githubusercontent.com/Koetai/biodiversity-fdp/main/fdp/geonames-fdp/catalog.ttl#catalog> a dcat:Catalog ;
+    dcterms:description "Over 12 million place names with coordinates, feature classes and administrative hierarchy; the usual way to resolve locality strings and country/admin codes in occurrence data."@en ;
+    dcterms:identifier "https://koetai.github.io/biodiversity-fdp/fdp/geonames-fdp/catalog.ttl#catalog",
+        "https://raw.githubusercontent.com/Koetai/biodiversity-fdp/main/fdp/geonames-fdp/catalog.ttl#catalog" ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcterms:publisher <https://raw.githubusercontent.com/Koetai/biodiversity-fdp/main/fdp/geonames-fdp/publisher-geonames> ;
+    dcterms:title "GeoNames — geographical names gazetteer"@en ;
+    dcat:dataset <https://raw.githubusercontent.com/Koetai/biodiversity-fdp/main/fdp/geonames-fdp/geonames-gazetteer> ;
+    dcat:keyword "gazetteer"@en,
+        "georeferencing"@en,
+        "place names"@en ;
+    dcat:landingPage <https://www.geonames.org> .
+
 <https://raw.githubusercontent.com/Koetai/biodiversity-fdp/main/fdp/inaturalist-fdp/catalog.ttl#catalog> a dcat:Catalog ;
     dcterms:description "Community-sourced, photo-vouchered observations of organisms and the iNaturalist taxonomy. Native access on inaturalist.org, plus the research-grade subset republished through GBIF (portal, API, AWS Parquet snapshots and the QLever RDF graph)."@en ;
     dcterms:identifier "https://koetai.github.io/biodiversity-fdp/fdp/inaturalist-fdp/catalog.ttl#catalog",
@@ -1577,6 +1952,40 @@
     dcat:endpointDescription <https://api.inaturalist.org/v1/swagger.json> ;
     dcat:endpointURL <https://api.inaturalist.org/v1/> .
 
+<https://raw.githubusercontent.com/Koetai/biodiversity-fdp/main/fdp/openstreetmap-fdp/catalog.ttl#catalog> a dcat:Catalog ;
+    dcterms:description "Nodes, ways and relations with free-form tags: protected areas, land cover, water bodies, trails and places that give spatial context to biodiversity records. Native APIs and planet files, plus the osm2rdf RDF conversion queryable on QLever."@en ;
+    dcterms:identifier "https://koetai.github.io/biodiversity-fdp/fdp/openstreetmap-fdp/catalog.ttl#catalog",
+        "https://raw.githubusercontent.com/Koetai/biodiversity-fdp/main/fdp/openstreetmap-fdp/catalog.ttl#catalog" ;
+    dcterms:license <https://opendatacommons.org/licenses/odbl/1-0/> ;
+    dcterms:publisher <https://raw.githubusercontent.com/Koetai/biodiversity-fdp/main/fdp/openstreetmap-fdp/publisher-osmf> ;
+    dcterms:title "OpenStreetMap — collaborative map of the world"@en ;
+    dcat:dataset <https://raw.githubusercontent.com/Koetai/biodiversity-fdp/main/fdp/openstreetmap-fdp/osm-live>,
+        <https://raw.githubusercontent.com/Koetai/biodiversity-fdp/main/fdp/openstreetmap-fdp/osm-planet-2026-09-28>,
+        <https://raw.githubusercontent.com/Koetai/biodiversity-fdp/main/fdp/openstreetmap-fdp/osm-rdf> ;
+    dcat:keyword "geography"@en,
+        "land cover"@en,
+        "map"@en,
+        "protected area"@en ;
+    dcat:landingPage <https://www.openstreetmap.org> .
+
+<https://raw.githubusercontent.com/Koetai/biodiversity-fdp/main/fdp/openstreetmap-fdp/osm-planet-2026-09-28> a dcat:Dataset ;
+    dcterms:description "Weekly full-planet export (planet-260928)."@en ;
+    dcterms:identifier "OSM-planet-260928" ;
+    dcterms:issued "2026-09-28"^^xsd:date ;
+    dcterms:license <https://opendatacommons.org/licenses/odbl/1-0/> ;
+    dcterms:publisher <https://raw.githubusercontent.com/Koetai/biodiversity-fdp/main/fdp/openstreetmap-fdp/publisher-osmf> ;
+    dcterms:title "OpenStreetMap planet 2026-09-28"@en ;
+    dcat:distribution <https://raw.githubusercontent.com/Koetai/biodiversity-fdp/main/fdp/openstreetmap-fdp/dist-planet-aws-orc>,
+        <https://raw.githubusercontent.com/Koetai/biodiversity-fdp/main/fdp/openstreetmap-fdp/dist-planet-geofabrik>,
+        <https://raw.githubusercontent.com/Koetai/biodiversity-fdp/main/fdp/openstreetmap-fdp/dist-planet-pbf>,
+        <https://raw.githubusercontent.com/Koetai/biodiversity-fdp/main/fdp/openstreetmap-fdp/dist-planet-xml> ;
+    dcat:landingPage <https://planet.openstreetmap.org/> ;
+    dcat:version "260928" .
+
+<https://raw.githubusercontent.com/Koetai/biodiversity-fdp/main/fdp/openstreetmap-fdp/publisher-freiburg> a foaf:Organization ;
+    foaf:homepage <https://ad.informatik.uni-freiburg.de> ;
+    foaf:name "University of Freiburg — Chair of Algorithms and Data Structures (QLever, osm2rdf)"@en .
+
 <https://raw.githubusercontent.com/Koetai/biodiversity-fdp/main/fdp/plazi-fdp/catalog.ttl#catalog> a dcat:Catalog ;
     dcterms:description "Taxonomic treatments, material citations, figures and bibliographic data liberated from published literature. Plazi publishes the same content through many channels: TreatmentBank, its APIs, XML and RDF in git, a SPARQL endpoint, Synospecies, GBIF and Zenodo."@en ;
     dcterms:identifier "https://koetai.github.io/biodiversity-fdp/fdp/plazi-fdp/catalog.ttl#catalog",
@@ -1609,6 +2018,14 @@
     dcat:accessURL <https://github.com/plazi/treatments-rdf> ;
     dcat:mediaType <https://www.iana.org/assignments/media-types/text/turtle> .
 
+<https://raw.githubusercontent.com/Koetai/biodiversity-fdp/main/fdp/uniprot-fdp/dist-ftp-rdf> a dcat:Distribution ;
+    dcterms:description "How to get it: download the compressed RDF/XML parts from current_release/rdf/ and load them into a triple store (several hundred GB uncompressed)."@en ;
+    dcterms:format <http://publications.europa.eu/resource/authority/file-type/RDF_XML> ;
+    dcterms:title "UniProt RDF dump — RDF/XML"@en ;
+    dcterms:type <https://raw.githubusercontent.com/Koetai/biodiversity-fdp/main/fdp/vocab/access-methods.ttl#rdf-dump> ;
+    dcat:accessURL <https://ftp.uniprot.org/pub/databases/uniprot/current_release/rdf/> ;
+    dcat:mediaType <https://www.iana.org/assignments/media-types/application/rdf+xml> .
+
 <https://raw.githubusercontent.com/Koetai/biodiversity-fdp/main/fdp/bhl-fdp/publisher-bhl> a foaf:Organization ;
     foaf:homepage <https://www.biodiversitylibrary.org> ;
     foaf:name "Biodiversity Heritage Library"@en .
@@ -1630,6 +2047,10 @@
     dcterms:title "S3 bucket gbif-open-data-eu-central-1 (Frankfurt)"@en ;
     dcat:endpointURL <https://gbif-open-data-eu-central-1.s3.eu-central-1.amazonaws.com/> .
 
+<https://raw.githubusercontent.com/Koetai/biodiversity-fdp/main/fdp/geonames-fdp/publisher-geonames> a foaf:Organization ;
+    foaf:homepage <https://www.geonames.org> ;
+    foaf:name "GeoNames"@en .
+
 <https://raw.githubusercontent.com/Koetai/biodiversity-fdp/main/fdp/inaturalist-fdp/dist-obs-gbif> a dcat:Distribution ;
     dcterms:description "How to get it: search on gbif.org, or GET https://api.gbif.org/v1/occurrence/search?datasetKey=50c9509d-22c7-4a22-a47d-8c48425ef4a7 for JSON; for bulk, request an occurrence download (free GBIF account) filtered on that datasetKey to get a citable DOI. 168 702 609 occurrences on 2026-10-06, GBIF-interpreted (taxonomy matched to the GBIF backbone, flags in issue)."@en ;
     dcterms:identifier "https://doi.org/10.15468/ab3s5x" ;
@@ -1642,6 +2063,21 @@
     dcat:accessURL <https://www.gbif.org/dataset/50c9509d-22c7-4a22-a47d-8c48425ef4a7> ;
     dcat:mediaType <https://www.iana.org/assignments/media-types/application/json> ;
     prov:wasDerivedFrom <https://raw.githubusercontent.com/Koetai/biodiversity-fdp/main/fdp/inaturalist-fdp/dist-obs-dwca> .
+
+<https://raw.githubusercontent.com/Koetai/biodiversity-fdp/main/fdp/uniprot-fdp/catalog.ttl#catalog> a dcat:Catalog ;
+    dcterms:description "Protein sequences and functional annotation (UniProtKB Swiss-Prot and TrEMBL, UniRef, UniParc, Proteomes) and the UniProt taxonomy. Links to biodiversity via NCBI taxon identifiers and up:scientificName."@en ;
+    dcterms:identifier "https://koetai.github.io/biodiversity-fdp/fdp/uniprot-fdp/catalog.ttl#catalog",
+        "https://raw.githubusercontent.com/Koetai/biodiversity-fdp/main/fdp/uniprot-fdp/catalog.ttl#catalog" ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcterms:publisher <https://raw.githubusercontent.com/Koetai/biodiversity-fdp/main/fdp/uniprot-fdp/publisher-uniprot> ;
+    dcterms:title "UniProt — Universal Protein Resource"@en ;
+    dcat:dataset <https://raw.githubusercontent.com/Koetai/biodiversity-fdp/main/fdp/uniprot-fdp/uniprot-2026-03>,
+        <https://raw.githubusercontent.com/Koetai/biodiversity-fdp/main/fdp/uniprot-fdp/uniprot-previous> ;
+    dcat:keyword "functional annotation"@en,
+        "protein"@en,
+        "sequence"@en,
+        "taxonomy"@en ;
+    dcat:landingPage <https://www.uniprot.org> .
 
 <https://raw.githubusercontent.com/Koetai/biodiversity-fdp/main/fdp/flair-gg-fdp/publisher-bgusal> a foaf:Organization ;
     foaf:homepage <https://bgusal.linkeddata.systems> ;
@@ -1672,6 +2108,10 @@
         "taxonomy"@en ;
     dcat:landingPage <https://www.gbif.org> .
 
+<https://raw.githubusercontent.com/Koetai/biodiversity-fdp/main/fdp/openstreetmap-fdp/publisher-osmf> a foaf:Organization ;
+    foaf:homepage <https://osmfoundation.org> ;
+    foaf:name "OpenStreetMap Foundation and contributors"@en .
+
 <https://raw.githubusercontent.com/Koetai/biodiversity-fdp/main/fdp/enpkg-fdp/publisher-source> a foaf:Organization ;
     foaf:homepage <https://www.unifr.ch/bio/en/groups/allard/> ;
     foaf:name "COMMONS Lab, University of Fribourg"@en .
@@ -1699,6 +2139,10 @@
 <https://raw.githubusercontent.com/Koetai/biodiversity-fdp/main/fdp/plazi-fdp/publisher-plazi> a foaf:Organization ;
     foaf:homepage <https://plazi.org> ;
     foaf:name "Plazi"@en .
+
+<https://raw.githubusercontent.com/Koetai/biodiversity-fdp/main/fdp/uniprot-fdp/publisher-uniprot> a foaf:Organization ;
+    foaf:homepage <https://www.uniprot.org> ;
+    foaf:name "UniProt Consortium (EMBL-EBI, SIB, PIR)"@en .
 
 <https://raw.githubusercontent.com/Koetai/biodiversity-fdp/main/fdp/flair-gg-fdp/publisher-bgv> a foaf:Organization ;
     foaf:homepage <http://www.bancodegermoplasma.upm.es/> ;
