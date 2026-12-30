@@ -1,6 +1,6 @@
 [
   {
-    "@id": "https://koetai.github.io/biodiversity-fdp/fdp/biodiversity-index/catalog.ttl",
+    "@id": "https://fdp.duchennedatafoundation.org",
     "@type": [
       "https://w3id.org/fdp/fdp-o#FAIRDataPoint",
       "http://www.w3.org/ns/dcat#DataService"
@@ -8,23 +8,23 @@
     "http://purl.org/dc/terms/modified": [
       {
         "@type": "http://www.w3.org/2001/XMLSchema#dateTime",
-        "@value": "2026-12-29T10:16:25.825189+00:00"
+        "@value": "2026-12-30T10:08:43.184401+00:00"
       }
     ],
     "http://purl.org/dc/terms/title": [
       {
         "@language": "en",
-        "@value": ""
+        "@value": "Duchenne FAIR Data Point"
       }
     ],
     "http://www.w3.org/ns/dcat#endpointURL": [
       {
-        "@id": "https://koetai.github.io/biodiversity-fdp/fdp/biodiversity-index/catalog.ttl"
+        "@id": "https://fdp.duchennedatafoundation.org"
       }
     ],
     "https://schema.org/numberOfItems": [
       {
-        "@value": 9
+        "@value": 1
       }
     ]
   },
@@ -43,7 +43,7 @@
     "http://purl.org/dc/terms/modified": [
       {
         "@type": "http://www.w3.org/2001/XMLSchema#dateTime",
-        "@value": "2026-12-29T10:16:25.825189+00:00"
+        "@value": "2026-12-30T10:08:43.184401+00:00"
       }
     ],
     "http://purl.org/dc/terms/title": [
@@ -64,7 +64,7 @@
     ]
   },
   {
-    "@id": "https://fdp.duchennedatafoundation.org",
+    "@id": "https://koetai.github.io/biodiversity-fdp/fdp/biodiversity-index/catalog.ttl",
     "@type": [
       "https://w3id.org/fdp/fdp-o#FAIRDataPoint",
       "http://www.w3.org/ns/dcat#DataService"
@@ -72,23 +72,52 @@
     "http://purl.org/dc/terms/modified": [
       {
         "@type": "http://www.w3.org/2001/XMLSchema#dateTime",
-        "@value": "2026-12-29T10:16:25.825189+00:00"
+        "@value": "2026-12-30T10:08:43.184401+00:00"
       }
     ],
     "http://purl.org/dc/terms/title": [
       {
         "@language": "en",
-        "@value": "Duchenne FAIR Data Point"
+        "@value": ""
       }
     ],
     "http://www.w3.org/ns/dcat#endpointURL": [
       {
-        "@id": "https://fdp.duchennedatafoundation.org"
+        "@id": "https://koetai.github.io/biodiversity-fdp/fdp/biodiversity-index/catalog.ttl"
       }
     ],
     "https://schema.org/numberOfItems": [
       {
-        "@value": 1
+        "@value": 9
+      }
+    ]
+  },
+  {
+    "@id": "http://fairdatapointorphanet.info:7070",
+    "@type": [
+      "https://w3id.org/fdp/fdp-o#FAIRDataPoint",
+      "http://www.w3.org/ns/dcat#DataService"
+    ],
+    "http://purl.org/dc/terms/modified": [
+      {
+        "@type": "http://www.w3.org/2001/XMLSchema#dateTime",
+        "@value": "2026-12-30T10:08:43.184401+00:00"
+      }
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@language": "en",
+        "@value": ""
+      }
+    ],
+    "http://www.w3.org/ns/dcat#endpointURL": [
+      {
+        "@id": "http://fairdatapointorphanet.info:7070"
+      }
+    ],
+    "https://schema.org/numberOfItems": [
+      {
+        "@value": 2
       }
     ]
   },
@@ -111,7 +140,7 @@
     "http://purl.org/dc/terms/modified": [
       {
         "@type": "http://www.w3.org/2001/XMLSchema#dateTime",
-        "@value": "2026-12-29T10:16:25.825189+00:00"
+        "@value": "2026-12-30T10:08:43.184401+00:00"
       }
     ],
     "http://purl.org/dc/terms/publisher": [
@@ -158,7 +187,7 @@
     "http://purl.org/dc/terms/modified": [
       {
         "@type": "http://www.w3.org/2001/XMLSchema#dateTime",
-        "@value": "2026-12-29T10:16:25.825189+00:00"
+        "@value": "2026-12-30T10:08:43.184401+00:00"
       }
     ],
     "http://purl.org/dc/terms/title": [
@@ -175,35 +204,6 @@
     "https://schema.org/numberOfItems": [
       {
         "@value": 20
-      }
-    ]
-  },
-  {
-    "@id": "http://fairdatapointorphanet.info:7070",
-    "@type": [
-      "https://w3id.org/fdp/fdp-o#FAIRDataPoint",
-      "http://www.w3.org/ns/dcat#DataService"
-    ],
-    "http://purl.org/dc/terms/modified": [
-      {
-        "@type": "http://www.w3.org/2001/XMLSchema#dateTime",
-        "@value": "2026-12-29T10:16:25.825189+00:00"
-      }
-    ],
-    "http://purl.org/dc/terms/title": [
-      {
-        "@language": "en",
-        "@value": ""
-      }
-    ],
-    "http://www.w3.org/ns/dcat#endpointURL": [
-      {
-        "@id": "http://fairdatapointorphanet.info:7070"
-      }
-    ],
-    "https://schema.org/numberOfItems": [
-      {
-        "@value": 2
       }
     ]
   }
