@@ -23,7 +23,7 @@
     dcterms:conformsTo [ rdfs:label "FAIR Data Point Profile" ],
         <https://www.purl.org/fairtools/fdp/schema/0.1/fdpMetadata> ;
     dcterms:description "This FAIR Data Point deployment is used to describe WikiPathways." ;
-    dcterms:hasVersion "20260810" ;
+    dcterms:hasVersion "20261210" ;
     dcterms:issued "2023-03-10T07:42:08+00:00"^^xsd:dateTime ;
     dcterms:keyword "biological pathway",
         "biomarker",
@@ -33,45 +33,45 @@
         "rare disease" ;
     dcterms:language <http://id.loc.gov/vocabulary/iso639-1/en> ;
     dcterms:license <https://creativecommons.org/publicdomain/zero/1.0/> ;
-    dcterms:modified "2026-08-16T06:39:23.078536+00:00"^^xsd:dateTime ;
+    dcterms:modified "2027-01-02T07:03:11.682597+00:00"^^xsd:dateTime ;
     dcterms:publisher <https://wikipathways.org/> ;
     dcterms:title "WikiPathways FAIR Data Point" ;
     dcat:contactPoint <https://fdp.wikipathways.org/contact/> ;
-    dcat:landingPage <https://data.wikipathways.org/20260810/> ;
+    dcat:landingPage <https://data.wikipathways.org/20261210/> ;
     dcat:theme <http://vocabularies.wikipathways.org/wp#Pathway> ;
     foaf:logo <https://upload.wikimedia.org/wikipedia/commons/8/83/Wplogo_with_text_500.png> ;
     ns1:personalData "false" ;
     ns1:vpConnection ns1:VPDiscoverable ;
     fdp-o:metadataCatalog <https://fdp.wikipathways.org/catalog/index.ttl> ;
     fdp-o:metadataIssued "2023-03-10T07:42:08+00:00"^^xsd:dateTime ;
-    fdp-o:metadataModified "2026-08-16T06:39:23.078536+00:00"^^xsd:dateTime .
+    fdp-o:metadataModified "2027-01-02T07:03:11.682597+00:00"^^xsd:dateTime .
 
 <https://fdp.wikipathways.org/#accessRights> a dcterms:RightsStatement ;
     dcterms:description "This resource has no access restriction" .
 
 <https://fdp.wikipathways.org/contact/> ns2:url <https://github.com/wikipathways/fdp/issues> .
 
-<https://fdp.wikipathways.org/dataset/20260810/gmt/index.ttl> a dcat:Distribution ;
-    dcterms:title "WikiPathways 20260810, GMT files" .
+<https://fdp.wikipathways.org/dataset/20261210/gmt/index.ttl> a dcat:Distribution ;
+    dcterms:title "WikiPathways 20261210, GMT files" .
 
-<https://fdp.wikipathways.org/dataset/20260810/gpml/index.ttl> a dcat:Distribution ;
-    dcterms:title "WikiPathways 20260810, GPML files" .
+<https://fdp.wikipathways.org/dataset/20261210/gpml/index.ttl> a dcat:Distribution ;
+    dcterms:title "WikiPathways 20261210, GPML files" .
 
-<https://fdp.wikipathways.org/dataset/20260810/index.ttl> a dcat:Dataset ;
-    dcterms:title "WikiPathways 20260810" ;
-    dcat:distribution <https://fdp.wikipathways.org/dataset/20260810/gmt/index.ttl>,
-        <https://fdp.wikipathways.org/dataset/20260810/gpml/index.ttl>,
-        <https://fdp.wikipathways.org/dataset/20260810/rdf/index.ttl#gpml>,
-        <https://fdp.wikipathways.org/dataset/20260810/rdf/index.ttl#wp> .
+<https://fdp.wikipathways.org/dataset/20261210/index.ttl> a dcat:Dataset ;
+    dcterms:title "WikiPathways 20261210" ;
+    dcat:distribution <https://fdp.wikipathways.org/dataset/20261210/gmt/index.ttl>,
+        <https://fdp.wikipathways.org/dataset/20261210/gpml/index.ttl>,
+        <https://fdp.wikipathways.org/dataset/20261210/rdf/index.ttl#gpml>,
+        <https://fdp.wikipathways.org/dataset/20261210/rdf/index.ttl#wp> .
 
-<https://fdp.wikipathways.org/dataset/20260810/rdf/index.ttl#gpml> a dcat:Distribution ;
-    dcterms:title "WikiPathways 20260810, GPMLRDF file" ;
-    dcat:downloadURL <http://data.wikipathways.org/20260810/rdf/wikipathways-20260810-rdf-gpml.zip> ;
+<https://fdp.wikipathways.org/dataset/20261210/rdf/index.ttl#gpml> a dcat:Distribution ;
+    dcterms:title "WikiPathways 20261210, GPMLRDF file" ;
+    dcat:downloadURL <http://data.wikipathways.org/20261210/rdf/wikipathways-20261210-rdf-gpml.zip> ;
     dcat:mediaType "application/zip" .
 
-<https://fdp.wikipathways.org/dataset/20260810/rdf/index.ttl#wp> a dcat:Distribution ;
-    dcterms:title "WikiPathways 20260810, WPRDF file" ;
-    dcat:downloadURL <http://data.wikipathways.org/20260810/rdf/wikipathways-20260810-rdf-wp.zip> ;
+<https://fdp.wikipathways.org/dataset/20261210/rdf/index.ttl#wp> a dcat:Distribution ;
+    dcterms:title "WikiPathways 20261210, WPRDF file" ;
+    dcat:downloadURL <http://data.wikipathways.org/20261210/rdf/wikipathways-20261210-rdf-wp.zip> ;
     dcat:mediaType "application/zip" .
 
 <https://wikipathways.org/> a foaf:Agent ;
@@ -85,10 +85,10 @@
         [ rdfs:label "Catalog Profile" ] ;
     dcterms:isPartOf <http://fdp.wikipathways.org/index.ttl> ;
     dcterms:issued "2023-03-10T07:42:08+00:00"^^xsd:dateTime ;
-    dcterms:modified "2026-08-10T13:06:00+00:00"^^xsd:dateTime ;
+    dcterms:modified "2026-12-10T13:06:00+00:00"^^xsd:dateTime ;
     dcterms:title "WikiPathways Catalog" ;
-    dcat:dataset <https://fdp.wikipathways.org/dataset/20260810/index.ttl> ;
+    dcat:dataset <https://fdp.wikipathways.org/dataset/20261210/index.ttl> ;
     foaf:homePage <https://data.wikipathways.org/> ;
     fdp-o:metadataIssued "2023-03-10T07:42:08+00:00"^^xsd:dateTime ;
-    fdp-o:metadataModified "2026-08-10T13:06:00+00:00"^^xsd:dateTime .
+    fdp-o:metadataModified "2026-12-10T13:06:00+00:00"^^xsd:dateTime .
 
